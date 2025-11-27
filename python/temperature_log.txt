@@ -1,0 +1,10 @@
+Day 7: 52.0
+Day 7: 45.0
+Day 7: 41.0
+Day 7: 26.0
+Day 7: 36.0
+Day 7: 39.0
+Day 7: 87.0
+Average Temperature: 46.57142857142857
+Highest Temperature: 87.0
+Lowest Temperature: 26.0

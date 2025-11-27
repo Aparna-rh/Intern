@@ -1,0 +1,2 @@
+Name:sorna, grade:30 
+Name:abi, grade:53 

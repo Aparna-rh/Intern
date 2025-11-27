@@ -1,0 +1,102 @@
+User:rock | Computer: rock | Result: Tie
+User:paper | Computer: scissor | Result: computer wins
+User:scissor | Computer: rock | Result: computer wins
+User:scissor | Computer: rock | Result: computer wins
+User:scissor | Computer: paper | Result: user wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: paper | Result: computer wins
+User:paper | Computer: scissor | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: rock | Result: Tie
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+Final Score → User: 0 | Computer: 5
+User:rock | Computer: scissor | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: paper | Result: computer wins
+User:rock | Computer: scissor | Result: computer wins
+Final Score → User: 0 | Computer: 5
+User:rock | Computer: rock | Result: Tie
+User:paper | Computer: paper | Result: Tie
+User:paper | Computer: paper | Result: Tie
+User:scissor | Computer: scissor | Result: Tie
+User:paper | Computer: rock | Result: user wins
+User:paper | Computer: scissor | Result: computer wins
+User:paper | Computer: paper | Result: Tie
+User:paper | Computer: rock | Result: user wins
+User:paper | Computer: rock | Result: user wins
+User:paper | Computer: rock | Result: user wins
+User:scissor | Computer: paper | Result: user wins
+Final Score → User: 5 | Computer: 1
+User:rock | Computer: paper | Result: computer wins
+User:paper | Computer: scissor | Result: computer wins

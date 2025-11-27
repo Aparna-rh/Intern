@@ -1,0 +1,3 @@
+Difficulty: 50 | Attempts: 3 | Result: Win
+Difficulty: 10 | Attempts: 2 | Result: Win
+Difficulty: Easy | Attempts: 3 | Result: Win
